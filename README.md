@@ -57,6 +57,18 @@ A perceptual-learning trainer for adult amblyopia, inspired by RevitalVision. Ga
 
 <br />
 
+## Local LLM Infrastructure
+
+**[Local-LLM-Infrastructure](https://github.com/pu-007/Local-LLM-Infrastructure)** · Run LLMs locally on a 12GB laptop.
+
+A local inference setup for a 12GB laptop (RTX 5070 Ti Laptop GPU, 11.7GB of usable dedicated VRAM). It runs a three-tier mix — **Local Fast + Free Cloud Tier + Cloud Deep**: a local MoE model handles frequent, low-latency, privacy-sensitive work; free cloud channels take everyday coding and long-context analysis; flagship models step in for heavy engineering. `llama-swap` wraps `llama-server` in an OpenAI-compatible endpoint with a dynamic 64K KV pool, and Magpie routes each request between local and cloud.
+
+<sub>llama-swap + llama.cpp-cu13 · MiniCPM5-15B-A2.5B (IQ4_XS) · CUDA 13</sub>
+
+[Explore the project ↗](https://github.com/pu-007/Local-LLM-Infrastructure)
+
+<br />
+
 ## Make the tools fit.
 
 | Focus                         | Projects                                                                                                                    | What I build                                                                                                                           |
@@ -82,7 +94,7 @@ A perceptual-learning trainer for adult amblyopia, inspired by RevitalVision. Ga
 **Backend & systems** — Services, scripts, and integration.<br />
 **Linux & operations** — Terminal workflows, deployment, and maintenance.<br />
 **Smart home & IoT** — Voice, messages, and connected devices.<br />
-**Applied AI** — Fast experiments, checked results, and practical use.
+**Applied AI** — Fast experiments, checked results, and practical use. · [Local LLM Infrastructure](https://github.com/pu-007/Local-LLM-Infrastructure): three-tier local/cloud routing over a 64K dynamic KV pool.
 
 <div align="center">
 <br />
