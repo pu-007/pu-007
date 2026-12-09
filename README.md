@@ -69,6 +69,18 @@ A local inference setup for a 12GB laptop (RTX 5070 Ti Laptop GPU, 11.7GB of usa
 
 <br />
 
+## Slice it. Keep it private.
+
+**[MathSlice](https://github.com/pu-007/MathSlice)** · Cut homework into single questions, on your phone.
+
+An Android tool that turns scanned homework images or PDFs into one PNG per question. Adjust the cut lines or draw boxes by hand, then export to the gallery. Local text detection and recognition suggest the cuts, everything stays on the device, and no account is needed. Built for single-column handwritten math homework, with manual boxes for complex layouts, a recycle bin, and `.mathslice` backup and restore.
+
+<sub>Android · Kotlin · Jetpack Compose · ONNX (local OCR) · PdfRenderer</sub>
+
+[Open the project ↗](https://github.com/pu-007/MathSlice)
+
+<br />
+
 ## Make the tools fit.
 
 | Focus                         | Projects                                                                                                                    | What I build                                                                                                                           |
@@ -80,7 +92,7 @@ A local inference setup for a 12GB laptop (RTX 5070 Ti Laptop GPU, 11.7GB of usa
 
 <br />
 
-## 弘扬中华文化 / Chinese localization
+## Chinese localization
 
 - [chinese_find.nvim](https://github.com/pu-007/chinese_find.nvim): Chinese/ASCII punctuation equivalence for Neovim's f/F/t/T, ;, ,, and operator repeats.
 
