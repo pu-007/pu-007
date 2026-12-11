@@ -32,16 +32,13 @@ SVG motion, responsive layouts, image and font optimization, scripted releases, 
 
 ## Learn it. Make it clear.
 
-**[MitoclearTeaching](https://github.com/pu-007/MitoclearTeaching) · See how cells divide.**<br />
-A high-school AI-assisted project: interactive mitosis lessons, simulations, and Canvas charts.
+**[CPFlogger](https://github.com/pu-007/CPFlogger) · A private food journal for the C / P / F basics.**
 
-**[C / C++ Study Guide](https://github.com/pu-007/xauat-c-and-cpp-final-exam) · Study with a plan.**<br />
-AI-assisted exam materials, clear learning paths, runnable examples, and code checks.
+A minimalist Android app for tracking carbohydrates, protein, and fat targets. Compact meal entries, local Markdown storage, adaptive charts, and an offline nutrition guide keep the journal practical and private.
 
-**[Algorithm Practice](https://github.com/pu-007/lanqiao-cpp-b-journey) · Build the foundations.**<br />
-An ongoing journey through C++, algorithms, and problem solving.
+<sub>Android · Kotlin · Jetpack Compose · Markdown · Local-first</sub>
 
-<sub>Use AI to explore. Run the code. Check the answer. Understand why.</sub>
+[Open the project ↗](https://github.com/pu-007/CPFlogger)
 
 <br />
 
@@ -132,29 +129,6 @@ Exploring AI across apps, devices, and daily routines.
 
 **Useful tools · Made to be shared.**<br />
 Taking small experiments further, with open tools others can use.
-
-<br />
-
-## Made for someone.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>SlGift</h3>
-<b>A gift you can play.</b>
-<p>A personal gift turned into a pixel-art world. Floating islands, small surprises, and the freedom to choose.</p>
-<sub>Vue · JavaScript · Animation · Interaction design</sub>
-<p><a href="https://github.com/pu-007/SlGift">Open the gift ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>ShuangJu</h3>
-<b>A gift that remembers.</b>
-<p>A Flutter app made as a personal gift. Favorite dramas, saved lines, personal notes, and a birthday surprise.</p>
-<sub>Dart · Flutter · TMDB · App design</sub>
-<p><a href="https://github.com/pu-007/ShuangJu">Explore the app ↗</a></p>
-</td>
-</tr>
-</table>
 
 <br />
 
