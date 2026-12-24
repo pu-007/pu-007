@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="608" viewBox="0 0 420 608" role="img" aria-labelledby="title desc">
-<title id="title">Eight projects at the intersection of disciplines</title>
-<desc id="desc">GaborSight: Vision × MoonBit. CPFlogger: Nutrition × UX design. JinYongWuXia: Literature × Speech AI. MathSlice: Education × Local OCR. WOTS + dotfiles: Rust × WSL + Windows. Smart home: Voice × MQTT. Redmi Note 10 Pro: Android × Diagnostics. Caimei Electronics: Web design × DevOps.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="680" viewBox="0 0 420 680" role="img" aria-labelledby="title desc">
+<title id="title">Nine areas of work at the intersection of disciplines</title>
+<desc id="desc">GaborSight: Vision × MoonBit. CPFlogger: Nutrition × UX design. JinYongWuXia: Literature × Speech AI. MathSlice: Education × Local OCR. WOTS + dotfiles: Rust × WSL + Windows. Neovim plugins: Chinese input × Lua. Smart home: Voice × MQTT. Redmi Note 10 Pro: Android × Diagnostics. Caimei Electronics: Web design × DevOps.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2="1"><stop stop-color="#101426"/><stop offset=".52" stop-color="#0d1120"/><stop offset="1" stop-color="#101d2b"/></linearGradient>
   <linearGradient id="spectrum" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#efadff"/><stop offset=".32" stop-color="#ab8afb"/><stop offset=".6" stop-color="#749aff"/><stop offset="1" stop-color="#69fff3"/></linearGradient>
   <radialGradient id="light"><stop stop-color="#6975e7" stop-opacity=".36"/><stop offset="1" stop-color="#6975e7" stop-opacity="0"/></radialGradient>
   <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".8" fill="#99c8ff" opacity=".16"/></pattern>
-  <clipPath id="frame"><rect width="420" height="608" rx="22"/></clipPath>
+  <clipPath id="frame"><rect width="420" height="680" rx="22"/></clipPath>
   <ellipse id="loop" rx="114" ry="112"/>
   <path id="star" d="M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6" fill="#e2e9ff"/>
 </defs>
 <style>
   text { font-family: 'Segoe UI', Arial, sans-serif; }
-  .signal { stroke-dasharray: 4 320; stroke-width: 2.8; stroke-linecap: round; animation: flow 6s linear infinite; }
+  .signal { stroke-dasharray: 4 360; stroke-width: 2.8; stroke-linecap: round; animation: flow 6s linear infinite; }
   .orbit { animation: spin 90s linear infinite; }
-  @keyframes flow { to { stroke-dashoffset: -324; } }
+  @keyframes flow { to { stroke-dashoffset: -364; } }
   @keyframes spin { to { transform: rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .signal, .orbit { animation: none; } }
 </style>
@@ -22,7 +22,7 @@
 <rect width="100%" height="100%" fill="url(#base)"/>
 <rect width="100%" height="100%" fill="url(#dots)"/>
 <g transform="translate(40 52)" color="#bca5ff">
-  <path id="line0" d="M233 0 C281 0 238 252 348 252" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <path id="line0" d="M233 0 C281 0 238 288 348 288" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line0" class="signal" style="animation-delay:-0s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(-60)"/>
@@ -31,7 +31,7 @@
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Vision × MoonBit</text>
 </g>
 <g transform="translate(40 124)" color="#ffa6bd">
-  <path id="line1" d="M233 0 C281 0 238 180 348 180" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <path id="line1" d="M233 0 C281 0 238 216 348 216" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line1" class="signal" style="animation-delay:-1.25s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(0)"/>
@@ -40,7 +40,7 @@
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Nutrition × UX design</text>
 </g>
 <g transform="translate(40 196)" color="#ffd393">
-  <path id="line2" d="M233 0 C281 0 238 108 348 108" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <path id="line2" d="M233 0 C281 0 238 144 348 144" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line2" class="signal" style="animation-delay:-2.5s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(60)"/>
@@ -49,7 +49,7 @@
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Literature × Speech AI</text>
 </g>
 <g transform="translate(40 268)" color="#6be3f8">
-  <path id="line3" d="M233 0 C281 0 238 36 348 36" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <path id="line3" d="M233 0 C281 0 238 72 348 72" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line3" class="signal" style="animation-delay:-3.75s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(120)"/>
@@ -58,7 +58,7 @@
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Education × Local OCR</text>
 </g>
 <g transform="translate(40 340)" color="#7aefc1">
-  <path id="line4" d="M233 0 C281 0 238 -36 348 -36" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <path id="line4" d="M233 0 C281 0 238 0 348 0" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line4" class="signal" style="animation-delay:-5s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(180)"/>
@@ -66,34 +66,43 @@
   <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">WOTS + dotfiles</text>
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Rust × WSL + Windows</text>
 </g>
-<g transform="translate(40 412)" color="#ffe787">
-  <path id="line5" d="M233 0 C281 0 238 -108 348 -108" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+<g transform="translate(40 412)" color="#a5edfd">
+  <path id="line5" d="M233 0 C281 0 238 -72 348 -72" fill="none" stroke="currentColor" stroke-opacity=".55"/>
   <use xlink:href="#line5" class="signal" style="animation-delay:-6.25s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(210)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-13-7H4V5H-13ZM-4.5-13V12M9-11H15M12-11V11M9 11H15"/></g>
+  <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">Neovim plugins</text>
+  <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Chinese input × Lua</text>
+</g>
+<g transform="translate(40 484)" color="#ffe787">
+  <path id="line6" d="M233 0 C281 0 238 -144 348 -144" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line6" class="signal" style="animation-delay:-7.5s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(240)"/>
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-14 0L0-12L14 0M-10-3V12H10V-3M-6 2Q0-4 6 2M-3 5Q0 2 3 5"/><circle cy="8" r="1" fill="currentColor"/></g>
   <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">Smart home</text>
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Voice × MQTT</text>
 </g>
-<g transform="translate(40 484)" color="#91baff">
-  <path id="line6" d="M233 0 C281 0 238 -180 348 -180" fill="none" stroke="currentColor" stroke-opacity=".55"/>
-  <use xlink:href="#line6" class="signal" style="animation-delay:-7.5s"/>
+<g transform="translate(40 556)" color="#91baff">
+  <path id="line7" d="M233 0 C281 0 238 -216 348 -216" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line7" class="signal" style="animation-delay:-8.75s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(300)"/>
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><rect x="-9" y="-14" width="18" height="28" rx="3"/><path d="M-2 10H2M-14 0H-5L-2-5L2 5L5 0H14"/></g>
   <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">Redmi Note 10 Pro</text>
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Android × Diagnostics</text>
 </g>
-<g transform="translate(40 556)" color="#e8a2ff">
-  <path id="line7" d="M233 0 C281 0 238 -252 348 -252" fill="none" stroke="currentColor" stroke-opacity=".55"/>
-  <use xlink:href="#line7" class="signal" style="animation-delay:-8.75s"/>
+<g transform="translate(40 628)" color="#e8a2ff">
+  <path id="line8" d="M233 0 C281 0 238 -288 348 -288" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line8" class="signal" style="animation-delay:-10s"/>
   <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(360)"/>
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-13-13L5-8L10 3L3 10L-8 5ZM-13-13L-3-3M2 11L11 2L14 5L5 14Z"/><circle r="3" cx="-1" cy="-1"/></g>
   <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">Caimei Electronics</text>
   <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Web design × DevOps</text>
 </g>
-<g transform="translate(381 304) scale(0.74)">
+<g transform="translate(381 340) scale(0.74)">
   <circle r="180" fill="url(#light)"/>
   <circle r="140" fill="none" stroke="#85aeec" stroke-dasharray="1 7" stroke-width="2" opacity=".45"/>
   <circle r="125" fill="#10142d" fill-opacity=".88" stroke="#a9cbff" stroke-opacity=".18"/>

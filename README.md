@@ -14,7 +14,7 @@ AI student at Xi’an University of Architecture and Technology · Building with
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/intersections-mobile.svg" />
-  <img width="100%" src="./assets/intersections.svg" alt="Eight projects spanning vision science, nutrition, literature, education, cross-platform tooling, smart homes, Android diagnostics and web design." />
+  <img width="100%" src="./assets/intersections.svg" alt="Nine areas of work: vision science, nutrition, literature, education, cross-platform tooling, Chinese editing in Neovim, smart homes, Android diagnostics and web design." />
 </picture>
 
 - **GaborSight** — I rebuilt my [first vision training app](https://github.com/pu-007/gaborsight-archive) as a MoonBit [library for visual stimuli](https://github.com/pu-007/gaborsight-science) and a [browser lab](https://github.com/pu-007/gaborsight-lab) for perception experiments.
@@ -22,6 +22,7 @@ AI student at Xi’an University of Architecture and Technology · Building with
 - **[JinYongWuXia 金庸与武侠小说](https://github.com/pu-007/JinYongWuXia)** — I turned ten TV lectures on Jin Yong’s fiction into a searchable archive with corrected transcripts, 83 timestamped topics and an offline mind map.
 - **[MathSlice](https://github.com/pu-007/MathSlice)** — On-device OCR suggests where to split scanned homework into questions. Students can adjust the cuts without uploading a page.
 - **[WOTS](https://github.com/pu-007/wots) · Linux, WSL & Windows** — My [dotfiles](https://github.com/pu-007/dotfiles) cover Zsh, Neovim, Yazi, pacman hooks and PowerShell. I wrote WOTS in Rust so a folder suffix tells it whether to link files on Linux or mirror them to Windows from WSL.
+- **Chinese editing in Neovim** — I wrote [chinese_find.nvim](https://github.com/pu-007/chinese_find.nvim) so `f,` finds both `,` and `，`. In WSL, [im-select-ahk.nvim](https://github.com/pu-007/im-select-ahk.nvim) switches the Windows input method to English for Normal mode and restores Chinese when I return to typing. It also supports Zsh vi mode.
 - **Smart home** — I extended Xiaomi’s XiaoAI speaker with [oxa-server](https://github.com/pu-007/oxa-server) so one phrase can trigger several actions. I also wrote [xiaopilot](https://github.com/pu-007/xiaopilot) in Rust to wake a server or switch PC displays over MQTT.
 - **Redmi Note 10 Pro** — After a failed ROM flash, I switched from trial and error to using AI to compare boot logs and partition layouts.
 - **[Caimei Electronics](https://sxcmdz.cn)** — I designed, deployed and maintain the company website, from animated SVGs to [scripted releases and HTTPS](https://github.com/pu-007/caimeidz-offcial-website).
@@ -32,8 +33,9 @@ I start by deciding how to check the result. Whisper wrote 黄荣 for 黄蓉. Bo
 
 ## Around my desk
 
-**Desktop** · [NeoCapsLockX](https://github.com/pu-007/NeoCapsLockX) / [QuickLook from WSL](https://github.com/pu-007/quicklook.yazi) / [Local LLM notes](https://github.com/pu-007/Local-LLM-Infrastructure)<br />
-**Localization** · [Neovim punctuation search](https://github.com/pu-007/chinese_find.nvim) / [Input method switching](https://github.com/pu-007/im-select-ahk.nvim) / ArchWiki translation
+**Chinese input & typography** · [Fcitx 5 Gruvbox](https://github.com/pu-007/fcitx5-gruvbox-dark-theme) / [JetXW](https://github.com/pu-007/JetXW/releases) / [JetXiaWu for Android](https://github.com/pu-007/Magisk-JetXiaWu) / ArchWiki translation<br />
+**Desktop** · [NeoCapsLockX](https://github.com/pu-007/NeoCapsLockX) / [quicklook.yazi](https://github.com/pu-007/quicklook.yazi) / [mpv-fzf-playlist](https://github.com/pu-007/mpv-fzf-playlist) / [Local LLM notes](https://github.com/pu-007/Local-LLM-Infrastructure)<br />
+**Study tools** · [Extract text from screen recordings](https://github.com/pu-007/extra_text_from_video) / [Split Word exams into questions and answer keys](https://github.com/pu-007/separate-qa)
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/top-langs-mobile.svg" />
