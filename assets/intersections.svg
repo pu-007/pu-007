@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+<title id="title">Eight projects at the intersection of disciplines</title>
+<desc id="desc">GaborSight: Vision × MoonBit. CPFlogger: Nutrition × UX design. JinYongWuXia: Literature × Speech AI. MathSlice: Education × Local OCR. WOTS + dotfiles: Rust × WSL + Windows. Smart home: Voice × MQTT. Redmi Note 10 Pro: Android × Diagnostics. Caimei Electronics: Web design × DevOps.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2="1"><stop stop-color="#101426"/><stop offset=".52" stop-color="#0d1120"/><stop offset="1" stop-color="#101d2b"/></linearGradient>
+  <linearGradient id="spectrum" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#efadff"/><stop offset=".32" stop-color="#ab8afb"/><stop offset=".6" stop-color="#749aff"/><stop offset="1" stop-color="#69fff3"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#6975e7" stop-opacity=".36"/><stop offset="1" stop-color="#6975e7" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".8" fill="#99c8ff" opacity=".16"/></pattern>
+  <clipPath id="frame"><rect width="960" height="400" rx="22"/></clipPath>
+  <ellipse id="loop" rx="114" ry="112"/>
+  <path id="star" d="M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6" fill="#e2e9ff"/>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; }
+  .signal { stroke-dasharray: 4 320; stroke-width: 2.8; stroke-linecap: round; animation: flow 6s linear infinite; }
+  .orbit { animation: spin 90s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -324; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .signal, .orbit { animation: none; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="100%" height="100%" fill="url(#base)"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<g transform="translate(278 56)" color="#bca5ff">
+  <path id="line0" d="M27 0 C98 0 50 87.84 148 109.44" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line0" class="signal" style="animation-delay:-0s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(-60)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-15 0Q0-20 15 0Q0 20-15 0Z"/><circle r="5.5"/><circle r="1.4" fill="currentColor"/></g>
+  <text x="-40" y="-3" text-anchor="end" fill="#f5f6ff" font-size="21" font-weight="bold">GaborSight</text>
+  <text x="-40" y="20" text-anchor="end" fill="currentColor" font-size="16">Vision × MoonBit</text>
+</g>
+<g transform="translate(278 152)" color="#ffa6bd">
+  <path id="line1" d="M27 0 C98 0 50 29.28 148 36.480000000000004" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line1" class="signal" style="animation-delay:-1.25s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(0)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M0-6C-16-13-15 5-7 12Q-4 14 0 12Q4 14 7 12C15 5 16-13 0-6ZM0-6Q-1-14 8-15Q8-8 0-6Z"/><path d="M-8 2H-4L-1-2L2 6L5 2H8"/></g>
+  <text x="-40" y="-3" text-anchor="end" fill="#f5f6ff" font-size="21" font-weight="bold">CPFlogger</text>
+  <text x="-40" y="20" text-anchor="end" fill="currentColor" font-size="16">Nutrition × UX design</text>
+</g>
+<g transform="translate(278 248)" color="#ffd393">
+  <path id="line2" d="M27 0 C98 0 50 -29.28 148 -36.480000000000004" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line2" class="signal" style="animation-delay:-2.5s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(60)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M0-6Q-6-11-13-9V10Q-6 8 0 12Q6 8 13 10V-9Q6-11 0-6V12M-9-2V3M-5-4V5M5-1V4M9-4V5"/></g>
+  <text x="-40" y="-3" text-anchor="end" fill="#f5f6ff" font-size="21" font-weight="bold">JinYongWuXia</text>
+  <text x="-40" y="20" text-anchor="end" fill="currentColor" font-size="16">Literature × Speech AI</text>
+</g>
+<g transform="translate(278 344)" color="#6be3f8">
+  <path id="line3" d="M27 0 C98 0 50 -87.84 148 -109.44" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line3" class="signal" style="animation-delay:-3.75s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(120)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-13-6V-12H-7M7-12H13V-6M13 6V12H7M-7 12H-13V6M5-6H-5L1 0L-5 6H5"/></g>
+  <text x="-40" y="-3" text-anchor="end" fill="#f5f6ff" font-size="21" font-weight="bold">MathSlice</text>
+  <text x="-40" y="20" text-anchor="end" fill="currentColor" font-size="16">Education × Local OCR</text>
+</g>
+<g transform="translate(682 56)" color="#7aefc1">
+  <path id="line4" d="M-27 0 C-98 0 -50 87.84 -148 109.44" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line4" class="signal" style="animation-delay:-5s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(180)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><rect x="-14" y="-11" width="28" height="22" rx="3"/><path d="M-9-5L-3 0L-9 5M1 5H8"/></g>
+  <text x="40" y="-3" text-anchor="start" fill="#f5f6ff" font-size="21" font-weight="bold">WOTS + dotfiles</text>
+  <text x="40" y="20" text-anchor="start" fill="currentColor" font-size="16">Rust × WSL + Windows</text>
+</g>
+<g transform="translate(682 152)" color="#ffe787">
+  <path id="line5" d="M-27 0 C-98 0 -50 29.28 -148 36.480000000000004" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line5" class="signal" style="animation-delay:-6.25s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(240)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-14 0L0-12L14 0M-10-3V12H10V-3M-6 2Q0-4 6 2M-3 5Q0 2 3 5"/><circle cy="8" r="1" fill="currentColor"/></g>
+  <text x="40" y="-3" text-anchor="start" fill="#f5f6ff" font-size="21" font-weight="bold">Smart home</text>
+  <text x="40" y="20" text-anchor="start" fill="currentColor" font-size="16">Voice × MQTT</text>
+</g>
+<g transform="translate(682 248)" color="#91baff">
+  <path id="line6" d="M-27 0 C-98 0 -50 -29.28 -148 -36.480000000000004" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line6" class="signal" style="animation-delay:-7.5s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(300)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><rect x="-9" y="-14" width="18" height="28" rx="3"/><path d="M-2 10H2M-14 0H-5L-2-5L2 5L5 0H14"/></g>
+  <text x="40" y="-3" text-anchor="start" fill="#f5f6ff" font-size="21" font-weight="bold">Redmi Note 10 Pro</text>
+  <text x="40" y="20" text-anchor="start" fill="currentColor" font-size="16">Android × Diagnostics</text>
+</g>
+<g transform="translate(682 344)" color="#e8a2ff">
+  <path id="line7" d="M-27 0 C-98 0 -50 -87.84 -148 -109.44" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+  <use xlink:href="#line7" class="signal" style="animation-delay:-8.75s"/>
+  <circle r="27" fill="currentColor" fill-opacity=".065" stroke="currentColor" stroke-opacity=".48"/>
+  <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(360)"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M-13-13L5-8L10 3L3 10L-8 5ZM-13-13L-3-3M2 11L11 2L14 5L5 14Z"/><circle r="3" cx="-1" cy="-1"/></g>
+  <text x="40" y="-3" text-anchor="start" fill="#f5f6ff" font-size="21" font-weight="bold">Caimei Electronics</text>
+  <text x="40" y="20" text-anchor="start" fill="currentColor" font-size="16">Web design × DevOps</text>
+</g>
+<g transform="translate(480 200) scale(1)">
+  <circle r="180" fill="url(#light)"/>
+  <circle r="140" fill="none" stroke="#85aeec" stroke-dasharray="1 7" stroke-width="2" opacity=".45"/>
+  <circle r="125" fill="#10142d" fill-opacity=".88" stroke="#a9cbff" stroke-opacity=".18"/>
+  <g transform="rotate(-26)">
+    <ellipse rx="173" ry="53" fill="none" stroke="url(#spectrum)" opacity=".55"/>
+    <circle cx="-151" cy="26" r="4" fill="#f5b7fe"/><circle cx="164" cy="-17" r="3" fill="#83f9ff"/>
+  </g>
+  <g class="orbit">
+    <g fill="none" stroke="url(#spectrum)" stroke-opacity=".84" stroke-width="1.25">
+      <use xlink:href="#loop" transform="rotate(0) scale(1 0.900)"/>
+      <use xlink:href="#loop" transform="rotate(5) scale(1 0.881)"/>
+      <use xlink:href="#loop" transform="rotate(10) scale(1 0.825)"/>
+      <use xlink:href="#loop" transform="rotate(15) scale(1 0.740)"/>
+      <use xlink:href="#loop" transform="rotate(20) scale(1 0.636)"/>
+      <use xlink:href="#loop" transform="rotate(25) scale(1 0.524)"/>
+      <use xlink:href="#loop" transform="rotate(30) scale(1 0.420)"/>
+      <use xlink:href="#loop" transform="rotate(35) scale(1 0.335)"/>
+      <use xlink:href="#loop" transform="rotate(40) scale(1 0.279)"/>
+      <use xlink:href="#loop" transform="rotate(45) scale(1 0.260)"/>
+      <use xlink:href="#loop" transform="rotate(50) scale(1 0.279)"/>
+      <use xlink:href="#loop" transform="rotate(55) scale(1 0.335)"/>
+      <use xlink:href="#loop" transform="rotate(60) scale(1 0.420)"/>
+      <use xlink:href="#loop" transform="rotate(65) scale(1 0.524)"/>
+      <use xlink:href="#loop" transform="rotate(70) scale(1 0.636)"/>
+      <use xlink:href="#loop" transform="rotate(75) scale(1 0.740)"/>
+      <use xlink:href="#loop" transform="rotate(80) scale(1 0.825)"/>
+      <use xlink:href="#loop" transform="rotate(85) scale(1 0.881)"/>
+      <use xlink:href="#loop" transform="rotate(90) scale(1 0.900)"/>
+      <use xlink:href="#loop" transform="rotate(95) scale(1 0.881)"/>
+      <use xlink:href="#loop" transform="rotate(100) scale(1 0.825)"/>
+      <use xlink:href="#loop" transform="rotate(105) scale(1 0.740)"/>
+      <use xlink:href="#loop" transform="rotate(110) scale(1 0.636)"/>
+      <use xlink:href="#loop" transform="rotate(115) scale(1 0.524)"/>
+      <use xlink:href="#loop" transform="rotate(120) scale(1 0.420)"/>
+      <use xlink:href="#loop" transform="rotate(125) scale(1 0.335)"/>
+      <use xlink:href="#loop" transform="rotate(130) scale(1 0.279)"/>
+      <use xlink:href="#loop" transform="rotate(135) scale(1 0.260)"/>
+      <use xlink:href="#loop" transform="rotate(140) scale(1 0.279)"/>
+      <use xlink:href="#loop" transform="rotate(145) scale(1 0.335)"/>
+      <use xlink:href="#loop" transform="rotate(150) scale(1 0.420)"/>
+      <use xlink:href="#loop" transform="rotate(155) scale(1 0.524)"/>
+      <use xlink:href="#loop" transform="rotate(160) scale(1 0.636)"/>
+      <use xlink:href="#loop" transform="rotate(165) scale(1 0.740)"/>
+      <use xlink:href="#loop" transform="rotate(170) scale(1 0.825)"/>
+      <use xlink:href="#loop" transform="rotate(175) scale(1 0.881)"/>
+    </g>
+  </g>
+  <circle r="7" fill="#e1dcff" opacity=".08"/><use xlink:href="#star" transform="scale(2.5)"/>
+  <use xlink:href="#star" x="-74" y="-119"/><use xlink:href="#star" x="93" y="104"/>
+  <use xlink:href="#star" x="-115" y="109"/><use xlink:href="#star" x="123" y="-105"/>
+</g>
+</g>
+</svg>

@@ -1,162 +1,52 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Zion Pu — Built with care." />
+<img width="82%" src="./assets/hero.svg" alt="Zion Pu — Built with care." />
 
-**AI student. Curious builder.**
+**I build software across disciplines, from vision science to Chinese literature.**
 
-I turn ideas into apps, tools, and connected experiences.<br />
-Sometimes to solve a problem. Sometimes to make someone smile.
-
-<sub>Xi’an University of Architecture and Technology · Building with AI since high school</sub>
-
-<br /><br />
+AI student at Xi’an University of Architecture and Technology · Building with AI since high school
 
 [Projects](https://github.com/pu-007?tab=repositories) &nbsp; / &nbsp; [Blog](https://pu-007.github.io) &nbsp; / &nbsp; [Bilibili](https://space.bilibili.com/336609200)
 
-<br />
-
 </div>
 
-## From design to live.
+## Selected work
 
-**[Caimei Electronics](https://github.com/pu-007/caimeidz-offcial-website) · A real business, online.**
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/intersections-mobile.svg" />
+  <img width="100%" src="./assets/intersections.svg" alt="Eight projects spanning vision science, nutrition, literature, education, cross-platform tooling, smart homes, Android diagnostics and web design." />
+</picture>
 
-A company website carried from visual design to deployment and upkeep.<br />
-SVG motion, responsive layouts, image and font optimization, scripted releases, and Caddy-managed HTTPS.
+- **GaborSight** — I rebuilt my [first vision training app](https://github.com/pu-007/gaborsight-archive) as a MoonBit [library for visual stimuli](https://github.com/pu-007/gaborsight-science) and a [browser lab](https://github.com/pu-007/gaborsight-lab) for perception experiments.
+- **[CPFlogger 碳蛋脂](https://github.com/pu-007/CPFlogger)** — My offline Android food journal. One detail I care about: you can photograph the leftovers, too. An optional AI assistant estimates what you ate, and you check it before saving.
+- **[JinYongWuXia 金庸与武侠小说](https://github.com/pu-007/JinYongWuXia)** — I turned ten TV lectures on Jin Yong’s fiction into a searchable archive with corrected transcripts, 83 timestamped topics and an offline mind map.
+- **[MathSlice](https://github.com/pu-007/MathSlice)** — On-device OCR suggests where to split scanned homework into questions. Students can adjust the cuts without uploading a page.
+- **[WOTS](https://github.com/pu-007/wots) · Linux, WSL & Windows** — My [dotfiles](https://github.com/pu-007/dotfiles) cover Zsh, Neovim, Yazi, pacman hooks and PowerShell. I wrote WOTS in Rust so a folder suffix tells it whether to link files on Linux or mirror them to Windows from WSL.
+- **Smart home** — I extended Xiaomi’s XiaoAI speaker with [oxa-server](https://github.com/pu-007/oxa-server) so one phrase can trigger several actions. I also wrote [xiaopilot](https://github.com/pu-007/xiaopilot) in Rust to wake a server or switch PC displays over MQTT.
+- **Redmi Note 10 Pro** — After a failed ROM flash, I switched from trial and error to using AI to compare boot logs and partition layouts.
+- **[Caimei Electronics](https://sxcmdz.cn)** — I designed, deployed and maintain the company website, from animated SVGs to [scripted releases and HTTPS](https://github.com/pu-007/caimeidz-offcial-website).
 
-<sub>Vue · TypeScript · GSAP · Linux · Caddy · Web operations</sub>
+## How I work with AI
 
-[Visit the website ↗](https://sxcmdz.cn)
+I start by deciding how to check the result. Whisper wrote 黄荣 for 黄蓉. Both sound like *Huáng Róng*, so I checked the subtitles and the story. In [GaborSight Workspace](https://github.com/pu-007/gaborsight-workspace), I use Orca to split coding, numerical checks and browser testing across agents. The reviewer calculates the expected result before reading the code.
 
-<br />
+## Around my desk
 
-## Learn it. Make it clear.
-
-**[CPFlogger](https://github.com/pu-007/CPFlogger) · A private food journal for the C / P / F basics.**
-
-A minimalist Android app for tracking carbohydrates, protein, and fat targets. Compact meal entries, local Markdown storage, adaptive charts, and an offline nutrition guide keep the journal practical and private.
-
-<sub>Android · Kotlin · Jetpack Compose · Markdown · Local-first</sub>
-
-[Open the project ↗](https://github.com/pu-007/CPFlogger)
-
-<br />
-
-## Built on science.
-
-**[Gabor Sight](https://github.com/pu-007/GaborSight) · Train the lazy eye, measure every trial.**
-
-A perceptual-learning trainer for adult amblyopia, inspired by RevitalVision. Gabor patches with lateral masking, an adaptive staircase, screen calibration, and per-trial data — all in the browser, fully offline.
-
-<sub>Vue 3 · TypeScript · WebGL2 · IndexedDB · PWA</sub>
-
-[Open the project ↗](https://github.com/pu-007/GaborSight)
-
-<br />
-
-## Local LLM Infrastructure
-
-**[Local-LLM-Infrastructure](https://github.com/pu-007/Local-LLM-Infrastructure)** · Run LLMs locally on a 12GB laptop.
-
-A local inference setup for a 12GB laptop (RTX 5070 Ti Laptop GPU, 11.7GB of usable dedicated VRAM). It runs a three-tier mix — **Local Fast + Free Cloud Tier + Cloud Deep**: a local MoE model handles frequent, low-latency, privacy-sensitive work; free cloud channels take everyday coding and long-context analysis; flagship models step in for heavy engineering. `llama-swap` wraps `llama-server` in an OpenAI-compatible endpoint with a dynamic 64K KV pool, and Magpie routes each request between local and cloud.
-
-<sub>llama-swap + llama.cpp-cu13 · MiniCPM5-15B-A2.5B (IQ4_XS) · CUDA 13</sub>
-
-[Explore the project ↗](https://github.com/pu-007/Local-LLM-Infrastructure)
-
-<br />
-
-## Slice it. Keep it private.
-
-**[MathSlice](https://github.com/pu-007/MathSlice)** · Cut homework into single questions, on your phone.
-
-An Android tool that turns scanned homework images or PDFs into one PNG per question. Adjust the cut lines or draw boxes by hand, then export to the gallery. Local text detection and recognition suggest the cuts, everything stays on the device, and no account is needed. Built for single-column handwritten math homework, with manual boxes for complex layouts, a recycle bin, and `.mathslice` backup and restore.
-
-<sub>Android · Kotlin · Jetpack Compose · ONNX (local OCR) · PdfRenderer</sub>
-
-[Open the project ↗](https://github.com/pu-007/MathSlice)
-
-<br />
-
-## Make the tools fit.
-
-| Focus                         | Projects                                                                                                                    | What I build                                                                                                                           |
-| :---------------------------- | :-------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
-| **A workspace of my own.**    | [dotfiles](https://github.com/pu-007/dotfiles) + [WOTS](https://github.com/pu-007/wots)                                     | Zsh, Neovim, Yazi, package hooks, and system settings. A Rust engine keeps configurations in sync across Arch Linux, WSL, and Windows. |
-| **Keep hands on keys.**       | [NeoCapsLockX](https://github.com/pu-007/NeoCapsLockX) + [im-select-ahk.nvim](https://github.com/pu-007/im-select-ahk.nvim) | Keyboard layers, window and mouse control, and input-method switching. AutoHotkey, Lua, and Windows APIs working together.             |
-| **Preview in place.**         | [quicklook.yazi](https://github.com/pu-007/quicklook.yazi)                                                                  | Windows QuickLook from Yazi in WSL. Lua, PowerShell, and cross-system path handling.                                                   |
-| **Connect words to actions.** | [oxa-server](https://github.com/pu-007/oxa-server) + [xiaopilot](https://github.com/pu-007/xiaopilot)                       | Voice-command extensions, Python actions, MQTT PC control, and Wake-on-LAN.                                                            |
-
-<br />
-
-## Chinese localization
-
-- [chinese_find.nvim](https://github.com/pu-007/chinese_find.nvim): Chinese/ASCII punctuation equivalence for Neovim's f/F/t/T, ;, ,, and operator repeats.
-
-- ArchWiki Chinese translation
-
-- [im-select-ahk.nvim](https://github.com/pu-007/im-select-ahk.nvim): enables automatic input method switching between Chinese and English
-
-## Across the stack.
-
-**Frontend & apps** — Layout, motion, and interaction.<br />
-**Backend & systems** — Services, scripts, and integration.<br />
-**Linux & operations** — Terminal workflows, deployment, and maintenance.<br />
-**Smart home & IoT** — Voice, messages, and connected devices.<br />
-**Applied AI** — Fast experiments, checked results, and practical use. · [Local LLM Infrastructure](https://github.com/pu-007/Local-LLM-Infrastructure): three-tier local/cloud routing over a 64K dynamic KV pool.
-
-<div align="center">
-<br />
-<img src="https://skillicons.dev/icons?i=python,rust,dart,js,ts,lua,c,cpp&theme=dark&perline=8" alt="Python, Rust, Dart, JavaScript, TypeScript, Lua, C, C++" />
-<br /><br />
-<img src="https://skillicons.dev/icons?i=vue,flutter,html,css,arch,docker,git,neovim&theme=dark&perline=8" alt="Vue, Flutter, HTML, CSS, Arch Linux, Docker, Git, Neovim" />
-<br /><br />
-<sub>Also in the mix: AutoHotkey · PowerShell · Zsh · MQTT · Caddy</sub>
-</div>
-
-<br />
-
-## Ideas I'm growing.
-
-> Small tools today. Deeper systems next.
-
-**Qixin · A home that cares.**<br />
-A design study connecting smart homes with emotional support. Context, personal memory, and user choice.<br />
-<sub>System design and offline flow checks so far. Real-home testing is a next step.</sub>
-
-**AI, anywhere · Help where it matters.**<br />
-Exploring AI across apps, devices, and daily routines.
-
-**Useful tools · Made to be shared.**<br />
-Taking small experiments further, with open tools others can use.
-
-<br />
-
-## Languages I build with.
-
-<div align="center">
+**Desktop** · [NeoCapsLockX](https://github.com/pu-007/NeoCapsLockX) / [QuickLook from WSL](https://github.com/pu-007/quicklook.yazi) / [Local LLM notes](https://github.com/pu-007/Local-LLM-Infrastructure)<br />
+**Localization** · [Neovim punctuation search](https://github.com/pu-007/chinese_find.nvim) / [Input method switching](https://github.com/pu-007/im-select-ahk.nvim) / ArchWiki translation
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/top-langs-mobile.svg" />
-  <img width="100%" src="./assets/top-langs.svg" alt="Most Used Languages across public non-fork repositories" />
+  <img width="100%" src="./assets/top-langs.svg" alt="Language breakdown by code size across my public non-fork repositories" />
 </picture>
 
-<sub>Language share reflects code size, not skill level.</sub>
-
-</div>
+<sub>Language shares reflect code size across my public non-fork repositories, not proficiency.</sub>
 
 ---
 
 <div align="center">
 
-### Stay curious. Build with care.
-
-Open to internships and thoughtful collaborations.<br />
-Applied AI · Software engineering · Connected devices
-
-<br />
-
-[Explore my work ↗](https://github.com/pu-007?tab=repositories)
+**Open to internships and collaborations in applied AI and software engineering.**
 
 <img width="100%" src="./assets/footer.svg" alt="" />
 

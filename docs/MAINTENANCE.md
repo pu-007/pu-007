@@ -31,5 +31,8 @@ missing-font substitutions. The name remains available through SVG title/desc
 and the README image alt text. Reduced-motion preferences stop the animation.
 assets/footer.svg uses the same palette.
 
-The skill-icon rows use skillicons.dev. All essential artwork and the language
-card are stored in this repository.
+The project map uses assets/intersections.svg on desktop and
+assets/intersections-mobile.svg on narrow screens. Keep the project labels and
+icons in sync with the README. Links belong in the text below the map since
+GitHub embeds the SVG as an image. The diagram needs no external resources
+or JavaScript and stays readable with reduced motion enabled.
