@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="680" viewBox="0 0 420 680" role="img" aria-labelledby="title desc">
 <title id="title">Nine areas of work at the intersection of disciplines</title>
-<desc id="desc">GaborSight: Vision × MoonBit. CPFlogger: Nutrition × UX design. JinYongWuXia: Literature × Speech AI. MathSlice: Education × Local OCR. WOTS + dotfiles: Rust × WSL + Windows. Neovim plugins: Chinese input × Lua. Smart home: Voice × MQTT. Redmi Note 10 Pro: Android × Diagnostics. Caimei Electronics: Web design × DevOps.</desc>
+<desc id="desc">GaborSight: Vision × MoonBit. CPFlogger: Nutrition × UX design. JinYongWuXia: Literature × Speech AI. MathSlice: Education × Local OCR. WOTS + dotfiles: Rust × WSL + Windows. Neovim plugins: Chinese input × Lua. Smart home: Voice × MQTT. Redmi Note 10 Pro: 5G hotspot × Charging. Caimei Electronics: Web design × DevOps.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2="1"><stop stop-color="#101426"/><stop offset=".52" stop-color="#0d1120"/><stop offset="1" stop-color="#101d2b"/></linearGradient>
   <linearGradient id="spectrum" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#efadff"/><stop offset=".32" stop-color="#ab8afb"/><stop offset=".6" stop-color="#749aff"/><stop offset="1" stop-color="#69fff3"/></linearGradient>
@@ -91,7 +91,7 @@
   <circle r="25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="21 136" transform="rotate(300)"/>
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><rect x="-9" y="-14" width="18" height="28" rx="3"/><path d="M-2 10H2M-14 0H-5L-2-5L2 5L5 0H14"/></g>
   <text x="36" y="-3" text-anchor="start" fill="#f5f6ff" font-size="18" font-weight="bold">Redmi Note 10 Pro</text>
-  <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">Android × Diagnostics</text>
+  <text x="36" y="20" text-anchor="start" fill="currentColor" font-size="15">5G hotspot × Charging</text>
 </g>
 <g transform="translate(40 628)" color="#e8a2ff">
   <path id="line8" d="M233 0 C281 0 238 -288 348 -288" fill="none" stroke="currentColor" stroke-opacity=".55"/>

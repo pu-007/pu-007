@@ -14,7 +14,7 @@ AI student at Xi’an University of Architecture and Technology · Building with
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/intersections-mobile.svg" />
-  <img width="100%" src="./assets/intersections.svg" alt="Nine areas of work: vision science, nutrition, literature, education, cross-platform tooling, Chinese editing in Neovim, smart homes, Android diagnostics and web design." />
+  <img width="100%" src="./assets/intersections.svg" alt="Nine areas of work: vision science, nutrition, literature, education, cross-platform tooling, Chinese editing in Neovim, smart homes, 5G hotspots and charging control, and web design." />
 </picture>
 
 - **GaborSight** — I rebuilt my [first vision training app](https://github.com/pu-007/gaborsight-archive) as a MoonBit [library for visual stimuli](https://github.com/pu-007/gaborsight-science) and a [browser lab](https://github.com/pu-007/gaborsight-lab) for perception experiments.
@@ -24,7 +24,7 @@ AI student at Xi’an University of Architecture and Technology · Building with
 - **[WOTS](https://github.com/pu-007/wots) · Linux, WSL & Windows** — My [dotfiles](https://github.com/pu-007/dotfiles) cover Zsh, Neovim, Yazi, pacman hooks and PowerShell. I wrote WOTS in Rust so a folder suffix tells it whether to link files on Linux or mirror them to Windows from WSL.
 - **Chinese editing in Neovim** — I wrote [chinese_find.nvim](https://github.com/pu-007/chinese_find.nvim) so `f,` finds both `,` and `，`. In WSL, [im-select-ahk.nvim](https://github.com/pu-007/im-select-ahk.nvim) switches the Windows input method to English for Normal mode and restores Chinese when I return to typing. It also supports Zsh vi mode.
 - **Smart home** — I extended Xiaomi’s XiaoAI speaker with [oxa-server](https://github.com/pu-007/oxa-server) so one phrase can trigger several actions. I also wrote [xiaopilot](https://github.com/pu-007/xiaopilot) in Rust to wake a server or switch PC displays over MQTT.
-- **[Redmi Note 10 Pro](https://github.com/pu-007/new_charger_fix)** — I used AI to compare boot logs and partition layouts after a failed flash, archived the ROMs and boot images with Git LFS, and turned the phone into a 5G hotspot. When the display stayed at 91% while the battery lost 271 mAh, I adapted a C++ charging module to check the fuel gauge. My [field guide](https://github.com/pu-007/new_charger_fix/blob/main/HOTSPOT.md) covers placement, Wi-Fi settings and charging diagnostics.
+- **[Redmi Note 10 Pro · 5G hotspot and bypass charging](https://github.com/pu-007/new_charger_fix)** — I turned the phone into an always-on Wi-Fi hotspot for my PC and smart plug. On a mount about 2 m above the floor, it picked up a stronger 5G signal upright than sideways. My [field guide](https://github.com/pu-007/new_charger_fix/blob/main/HOTSPOT.md) covers the placement tests, 2.4 GHz Wi-Fi settings and charging diagnostics. When the display stayed at 91% while the battery lost 271 mAh, I adapted a C++ module to check the fuel gauge and control charging.
 - **[Caimei Electronics](https://sxcmdz.cn)** — I designed, deployed and maintain the company website, from animated SVGs to [scripted releases and HTTPS](https://github.com/pu-007/caimeidz-offcial-website).
 
 ## How I work with AI
